@@ -53,7 +53,8 @@ The Home Page provides an overview of the banking analytics project and acts as 
 
 ### Dashboard Preview
 
-![HDFC Bank Home Page]<img width="601" height="329" alt="image" src="https://github.com/user-attachments/assets/52b54945-6165-4381-a18c-6644b83b9ed7" />
+![HDFC Bank Home Page]<img width="605" height="338" alt="Screenshot 2026-12-14 164855" src="https://github.com/user-attachments/assets/42645b73-c421-4505-bb89-558fc2f9b0d8" />
+
 
 
 ---
@@ -128,8 +129,7 @@ This dashboard helps compare branch performance, monitor transaction activities,
 
 ### Dashboard Preview
 
-![Branch Performance Dashboard]<img width="605" height="336" alt="Screenshot 2026-12-14 164932" src="https://github.com/user-attachments/assets/b2d22934-18c7-4491-b353-15a30727ea27" />
-
+![Branch Performance Dashboard]<img width="601" height="329" alt="Screenshot 2026-12-14 165941" src="https://github.com/user-attachments/assets/b4105f04-8e20-459a-bf16-7e28233561ac" />
 
 ---
 
