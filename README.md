@@ -57,7 +57,7 @@ The Home Page provides an overview of the banking analytics project and acts as 
 
 
 
----
+
 
 ## 2. 💰 Deposits vs Target Dashboard
 
@@ -80,7 +80,7 @@ This dashboard helps understand how deposit performance compares with business t
 ![Deposits vs Target Dashboard]<img width="603" height="342" alt="Screenshot 2026-12-14 164915" src="https://github.com/user-attachments/assets/3b7432b6-409f-4d71-a47e-82c38f795732" />
 
 
----
+
 
 ## 3. 🏦 Loan Portfolio Dashboard
 
@@ -105,7 +105,7 @@ This dashboard helps evaluate loan portfolio performance, understand loan produc
 ![Loan Portfolio Dashboard]<img width="605" height="336" alt="Screenshot 2026-12-14 164932" src="https://github.com/user-attachments/assets/02e1db7a-5f27-420e-a8e1-2c15a976f59b" />
 
 
----
+
 
 ## 4. 📍 Branch Performance Dashboard
 
@@ -131,7 +131,7 @@ This dashboard helps compare branch performance, monitor transaction activities,
 
 ![Branch Performance Dashboard]<img width="601" height="329" alt="Screenshot 2026-12-14 165941" src="https://github.com/user-attachments/assets/b4105f04-8e20-459a-bf16-7e28233561ac" />
 
----
+
 
 # 📈 Key Performance Indicators (KPIs)
 
